@@ -1,0 +1,16 @@
+.nuxt
+.output
+node_modules
+.DS_Store
+*.log
+.data
+.pnpm-store
+.vercel
+.env
+.env.*
+!.env.example
+
+# Materiais de referência não publicados no repositório
+/*.docx
+/*Dashboard*.png
+/*logo_provisorio.jpeg
