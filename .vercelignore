@@ -1,5 +1,5 @@
-*.docx
-*Dashboard*.png
-logo_provisorio.jpeg
+/*.docx
+/*Dashboard*.png
+/logo_provisorio.jpeg
 .data
 .pnpm-store
